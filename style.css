@@ -1,21 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12+Charted&display=swap');
+
+h1, h2 {
+	font-family: "Jacquard 12 Charted", system-ui;
+}
 body {
-	font-family: lingo;
+	font-family: 'Times New Roman', Times, serif;
 	background-color: black;
 	margin: 0;
 	padding: 0;
 	color: white;	
 	font-size: 18px;
 	overflow-x: hidden;
-}
-
-@font-face {
-	font-family: lingo;
-	src: url(assets/fonts/thatthatnewpixelfamilytest-square.otf);
-}
-@font-face {
-	font-family: lingo;
-	src: url(assets/fonts/thatthatnewpixelfamilytest-italicsquare.otf);
-	font-style: italic;
 }
 
 .hero {
@@ -210,8 +205,8 @@ pre {
 }
 .sidetag {
 	position: absolute;
-	bottom: -0.5em;
-	right: -30px;
+	bottom: -1em;
+	right: -60px;
 	rotate: -10deg;
 	transform-origin: bottom center;
 	backdrop-filter: blur(10px);
