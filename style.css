@@ -1,16 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Jacquard+12+Charted&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
 
-h1, h2 {
-	font-family: "Jacquard 12 Charted", system-ui;
+@font-face {
+	font-family: thatthat;
+	src: url(assets/fonts/ThatThatNewPixel-ItalicRound.woff);
+}
+
+h1, h2, body {
+	font-family: thatthat, 'Times New Roman', Times, serif;
 }
 body {
-	font-family: 'Times New Roman', Times, serif;
 	background-color: black;
 	margin: 0;
 	padding: 0;
 	color: white;	
 	font-size: 18px;
 	overflow-x: hidden;
+}
+p {
+  font-family: "VT323", monospace;
 }
 
 .hero {
